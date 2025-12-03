@@ -1,0 +1,30 @@
+[
+  {
+    "tipoAdvertencia": "43",
+    "tipo": "QUIMICO",
+    "nombreComercial": "asd",
+    "concentracion": "32",
+    "fechaVencimiento": "1900-09-02"
+  },
+  {
+    "etiquetaEcologica": "111",
+    "tipo": "ECOLOGICO",
+    "nombreComercial": "asdaasdasdasdas",
+    "concentracion": "3432",
+    "fechaVencimiento": "1876-09-22"
+  },
+  {
+    "tipoAdvertencia": "22",
+    "tipo": "QUIMICO",
+    "nombreComercial": "sdfsdf",
+    "concentracion": "566",
+    "fechaVencimiento": "2026-09-09"
+  },
+  {
+    "tipoAdvertencia": "345",
+    "tipo": "QUIMICO",
+    "nombreComercial": "sdf",
+    "concentracion": "435",
+    "fechaVencimiento": "2025-12-10"
+  }
+]
